@@ -1,0 +1,66 @@
+<nav>
+    <ul>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<section class="hero-section" id="home">
+    <div class="hero-content">
+        <h1>Barrister Ernest Ambe Che</h1>
+        <p>I fight for your rights</p>
+    </div>
+   </section>
+   <section class="features-section">
+    <div class"features-grid>
+        <div class="image controller">
+            <div id="feature virus">
+                <img src="law.jpeg" alt="law" width="100" height="100">
+                <h3>Cutting edge <br> Research</h3>
+            </div>
+            <div id="feature-item">
+                <img src="law.jpg" alt="law" width="100" height="100">
+                <h3>Published <br>Works</h3>
+             </div>
+             <div id="feature bacteria">
+                <img src="law3.jpg" alt="law" width="100" height="100">
+                <h3>Laboratory <br>Techniques</h3>
+             </div>
+             <div id="feature-fungi">
+                <img src="law4.jpg" alt="" width="100" height="100">
+                <h3>Innovative <br>Solutions</h3>
+             </div>
+        </div>
+    </div>
+   </section>
+    <footer>
+    <div class="container">
+        <p>&copy; 2025 Ernest Ambe Che .All rights reserved</p>
+    </div>
+   </footer>
+   <section class=".main">
+    <div class="container">
+        <h1><u>What my job is all about</u></h1>
+        <p>I am a lawyer based in Bamenda-Cameroon.I fight for your rights</p>
+        </div>
+        <div class="bgcircle">
+            <img src="parent.jpg" alt="law" width="35%" height="35%">
+        </div>
+</section>
+<section class="skills">
+    <h1><u><center>Skills</center></u></h1>
+    <div class="skillsets">
+        <div class="skillset">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>Murder Cases</li>
+                <li>Marital problems</li>
+                <li>land disputes</li>
+                <li>Brokering</li>
+            </ul>
+        </div>
+           </div>
+</section>
+    </div>
+  </section>  

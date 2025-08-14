@@ -1,0 +1,16 @@
+.container{
+       font-size: x-large;
+}
+ .img{
+    background-image: url(law3.jpg);
+    width: 70%;
+    height: 20%;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    background-size: cover;
+    background-position: center;
+    margin: 20px auto ;
+}
+    
+    

@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+.bgcircle{
+    background-image: (parent.jpg);
+    background-size: cover;
+}
+img{
+    border-radius: 50%;
+}
+/* first section styling */
+.main{
+    width: 100%;
+    height: 80vh;
+}
+.main nav{
+    width: 100%;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    box-shadow: 2px 2px 2px 2px #0a0a0a15;
+    background: green;
+    align-items: center;
+}
+.main nav .brand img{
+    background-color:blueviolet;
+}
+.main nav .brand span{
+    font-size: 28px;
+    font-weight: 500;
+    font-family: cursive;
+    position: absolute;
+    margin-top: 6px;
+    margin-left: 2px;
+    color: #424242;
+    
+}
+
+.main nav .nav-links{
+    width: 25%;
+    display: flex;
+    justify-content: space-between;
+
+}
+.main nav .nav-links a{
+    color: #3b3b3b;
+    font-size: 25px;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+}
+.main nav .nav-links a::after{
+    width: 0%;
+    height: 2px;
+    display: block;
+    background: #3b3b3b;
+    content: " ";
+}
+.main nav .nav-links #active::after{
+    width: auto;
+}
+.main nav .nav-links #inactive:hover::after{
+    width: 100%;
+    transition: 0.5s ease-in;
+}
+
+.main .layout{
+    position: relative;
+    top:-50%;
+    left:-20%;
+    transform: translate(20%, 50%);
+    width: 100%;
+    display: flex;
+    padding: 25px;
+    height: 100%;
+     align-items: center;
+     }
+.main .layout .abt-description{
+    width: 50%;
+    height: fit-content;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+}
+.main .layout .abt-description p{
+    font-size: 23px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #3d3d3d;
+    background-color: blue;
+}
+.main .layout .abt-description h1{
+    font-size: 68px;
+    color: #3d3d3d;
+    width: 420px;
+    line-height: 62px;
+    background-color: blue;
+}
+.main .layout .abt-description h1 span{
+    color: #808080;
+}
+.main .layout .abt-description .greetings{
+    margin-top: 50px;
+    background-color: blue;
+}
+.main .layout .abt-description .bio{
+    width: 550px;
+    background-color: blue;
+    
+}
+.main .layout .abt-description .cta{
+    width: 300px;
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    background-color: blue;
+}
+.main .layout .abt-description .cta a{
+    text-decoration: none;
+    margin-left: 12px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    box-shadow: 2px 2px 2px 2px #0a0a0a31;
+    background-color: blue;
+}
+.main .layout .abt-description .cta #gt{
+    background: blueviolet;
+    color: #3b3b3b;
+  }
+.main .layout .abt-description .cta #bp{
+    background-color: orange;
+    color: #ffffff;
+   }
+
+.main .layout .profile {
+    width: 50%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 50px;
+    }
+.main .layout .profile .bgcircle{
+    border: 4px dotted #808080;
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: greenyellow;
+
+}
+.main .layout .profile .bgcircle img{
+    background: black;
+    background-color: blue;
+}
+
+/* end of first section {hero section} */
+
+/* start of second section {Skills} */
+
+.skills{
+    width: 100%;
+    height: 35vh;
+    margin-top: 10px;
+    padding: 0 25px;
+    position: relative;
+    background-color: darkorange;
+    }
+.skills h1{
+    font-size: 45px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    color:yellow;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.skills .skillsets{
+    width: 100%;
+    padding: 15px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.skills .skillsets .skillset h3{
+    color: #3b3b3b;
+    font-weight: 600;
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.skills .skillsets .skillset ul{
+    list-style-type: none;
+    line-height: 34px;
+    margin-top: 10px;
+}
+.skills .skillsets .skillset ul li{
+    margin-left: 10px;
+    font-size: 20px;
+    color: #636363;
+}
+
+/* end of second section {Skills} */
+
+
+
+/* start of 4th section {footer} */
+
+footer{
+    width: 100%;
+    padding: 20px 25px;
+    background: black;
+    color: #ffffff;
+}
+
+/*end of section{fooster}*/{
+   width:100%;
+ display:flex;
+
+}
+
+
+
+
+
+
+   
+   
+    font-family: serif;
+    font-weight: 400   
+   
+   
+    width: 100%;
+    transition: 0.5s ease-in;
+   footer .topwrap .useful-link a::after{
+        width: 0%;
+        height: 2px;
+        display: block;
+        background: #ffffff;
+        content: " ";
+  
+       footer .top-wrap .useful-link:hover::after{
+            width: 100%;
+            transition: 0.5s ease-in;        
+                           
+    

@@ -1,0 +1,128 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: o;
+} 
+header{
+    background-color: #8174ff;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+header.nav li{
+    display: inline-block;
+    margin-right: 20px;
+}
+main{
+    display: flex;
+     direction: column;
+     align-items:center;
+     padding: 20px;
+}
+section.hero{
+    background-color: palegreen;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0 0 0 1);
+}
+section.home{
+    background-color: royalblue;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0 0 0 1);
+}
+section.resources{
+    background-color: paleturquoise;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0 0 0 1);
+}
+section.lessons{
+    background-color:rebeccapurple;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0 0 0 1);
+}
+section.experiences{
+    background-color: plum;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0 0 0 1);
+}
+h1{
+color: #333;
+margin-bottom: 20px;
+}
+h2{
+    color: #333;
+    margin-bottom: 20px;   
+}
+h3{
+    color: #333;
+margin-bottom: 20px;
+}
+buttom{
+    background-color: blue;
+    color: blue;
+    border: none;
+    padding: 10px 20px;
+    font-size: 10px;
+    cursor: pointer;
+}
+footer .top-wrap{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 32%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+footer{
+    width: 100%;
+    padding: 20px 25px;
+    background: rgba(8, 8, 148, 0.323);
+    color: pink
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+footer .top-wrap{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 32%;
+    
+}
+footer .top-wrap .useful-links{
+    display: block;
+    line-height: 30px;
+
+}
+footer .top-wrap .useful-links a{
+    text-decoration: none;
+    color: #000000ab;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 400;
+}
+footer .top-wrap .useful-links a:hover::after{
+    width: 100%;
+    transition: 0.5s ease-in;
+}
+footer .top-wrap .useful-links a::after{
+    width: 0%;
+    height: 2px;
+    display: block;
+    background: #000000;
+    content: "";
+}
+body{
+    background-color:skyblue;
+    justify-content: center;
+    border: #000000;
+}
+text{
+    color: #8174ff;
+    font-weight:5000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+/* end of 4th section {footer} *\
